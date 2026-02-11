@@ -13,7 +13,7 @@ jupyter = "^1.0.0"
 jupyterlab = "^4.1.6"
 openai = "^1.22.0"
 rich = "^13.7.1"
-pillow = "^10.3.0"
+pillow = "^12.1.1"
 pillow-heif = "^0.16.0"
 requests = "^2.31.0"
 
